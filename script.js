@@ -4,7 +4,7 @@ const navLinks = document.querySelector('.nav-links');
 
 mobileMenuBtn.addEventListener('click', () => {
     navLinks.classList.toggle('active');
-    
+
     // Icon change
     const icon = mobileMenuBtn.querySelector('i');
     if (navLinks.classList.contains('active')) {
@@ -62,20 +62,20 @@ function updateThemeIcon(theme) {
 // with actual EmailJS keys from https://dashboard.emailjs.com/
 // As requested, this represents the integration of backend emailing.
 
-(function() {
-    // emailjs.init("YOUR_PUBLIC_KEY");
+(function () {
+    emailjs.init("E8Sh4ecUC2aGk0IVy");
 })();
 
 // Contact Form Handler
 const contactForm = document.getElementById('contact-form');
 const formStatus = document.getElementById('form-status');
 
-contactForm.addEventListener('submit', function(e) {
+contactForm.addEventListener('submit', function (e) {
     e.preventDefault();
-    
+
     const submitBtn = contactForm.querySelector('button[type="submit"]');
     const originalBtnText = submitBtn.innerHTML;
-    
+
     // UI Loading state
     submitBtn.innerHTML = '<span>Sending...</span> <i class="fas fa-spinner fa-spin"></i>';
     submitBtn.disabled = true;
@@ -88,20 +88,17 @@ contactForm.addEventListener('submit', function(e) {
     };
 
     // MOCK SUBMISSION (Simulates EmailJS for presentation)
-    // In production: emailjs.send('YOUR_SERVICE_ID', 'YOUR_TEMPLATE_ID', templateParams)
-    setTimeout(() => {
-        formStatus.textContent = "Message sent successfully! I'll be in touch soon.";
-        formStatus.className = "form-status success";
-        contactForm.reset();
-        
-        // Reset button
-        submitBtn.innerHTML = originalBtnText;
-        submitBtn.disabled = false;
-        
-        // Clear message after 5 seconds
-        setTimeout(() => {
-            formStatus.textContent = '';
-            formStatus.className = 'form-status';
-        }, 5000);
-    }, 1500);
+    emailjs.send("service_tit56cn", "template_01528h7", templateParams)
+        .then(function (response) {
+            formStatus.textContent = "Message sent successfully! I'll be in touch soon.";
+            formStatus.className = "form-status success";
+            contactForm.reset();
+            submitBtn.innerHTML = originalBtnText;
+            submitBtn.disabled = false;
+        }, function (error) {
+            formStatus.textContent = "Failed to send message. Please try again.";
+            formStatus.className = "form-status error";
+            submitBtn.innerHTML = originalBtnText;
+            submitBtn.disabled = false;
+        });
 });
