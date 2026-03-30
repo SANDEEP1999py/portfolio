@@ -1,0 +1,31 @@
+Here's a rewritten, more structured version of your prompt that incorporates all the requirements, including the new email functionality:
+
+---
+
+**Prompt:**
+
+Create a complete, responsive portfolio website for me.  
+Use the following profiles to populate content:  
+- LinkedIn: https://www.linkedin.com/in/sandeep-bikundia-1a075a1b0/  
+- GitHub: https://github.com/SANDEEP1999py  
+
+**UI & Visual Design:**  
+- The overall style is inspired by neural networks with glassmorphism effects.  
+- Floating neural network lines, subtle brain-like structures, and abstract tech elements should be animated in the background.  
+- The color scheme should be based on the image I will provide (use it as reference for primary/secondary colors).  
+- Include a dark mode / light mode toggle that switches the entire theme seamlessly.  
+
+**Sections to include:**  
+1. **About Me** – an engaging bio; also include a contact form or message box within this section. When a visitor submits a message, it should be automatically sent to my email address (implement backend or use a service like EmailJS to handle this).  
+2. **Skills** – showcase technical and professional skills (use data from GitHub/LinkedIn as inspiration).  
+3. **Projects** – highlight projects from GitHub, with descriptions, tech stack, and links.  
+4. **Contact** – provide contact details, social links, and optionally a second form.  
+5. **Resume** – allow visitors to view or download my resume (you can embed a PDF or provide a downloadable link).  
+
+**Technical Requirements:**  
+- Fully responsive across all devices (mobile, tablet, desktop).  
+- Implement dark/light mode toggle with persistent user preference (localStorage).  
+- The “About” section’s message form must actually send the submitted data to my email (you may use a mock API endpoint or integrate EmailJS, but the prompt should make clear that email delivery is required).  
+- Use modern HTML/CSS/JS (or a framework like React if appropriate) and ensure smooth animations for the neural network background.  
+
+Make sure the portfolio is visually striking, interactive, and reflects a high‑tech, neural‑network theme while maintaining usability and accessibility.

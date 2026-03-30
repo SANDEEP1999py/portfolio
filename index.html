@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandeep Bikundia | Portfolio</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Neural Network Background Canvas -->
+    <canvas id="neuralCanvas"></canvas>
+
+    <!-- Navigation Bar -->
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">SB<span>.</span>AI</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="SANDEEP_BIKUNDIA_FlowCV_Resume_2026-03-30.pdf" download="Sandeep_Bikundia_Resume.pdf" class="btn-resume"><i class="fas fa-file-pdf"></i> Resume</a></li>
+            </ul>
+            <div class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-content">
+                <p class="greeting">Hello, world! I am</p>
+                <h1 class="name">Sandeep Bikundia</h1>
+                <h2 class="title" id="typewriter">AI Specialist & Data Scientist</h2>
+                <p class="bio-short">
+                    Transitioning from the commercial vehicle industry into Data Science. 
+                    Specializing in Deep Learning, System Optimization, and Python.<br>
+                    M.Tech in Power Electronics & Drives System.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn primary-btn"><i class="fas fa-code"></i> View Work</a>
+                    <a href="#contact" class="btn secondary-btn"><i class="fas fa-envelope"></i> Let's Talk</a>
+                </div>
+                <div class="social-links-hero">
+                    <a href="https://github.com/SANDEEP1999py" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/sandeep-bikundia-1a075a1b0/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://www.kaggle.com/SandyBikundia13" target="_blank" aria-label="Kaggle"><i class="fab fa-kaggle"></i></a>
+                    <a href="mailto:sandybikundia1312@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section glass-panel">
+            <div class="container">
+                <h2 class="section-title"><span>01.</span> About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>I am currently transitioning from a career in the automotive industry, where I provided AI-based solutions for commercial vehicles, into the exciting world of data science.</p>
+                        <p>With a solid foundation in Electrical Engineering from MBM Engineering College and a Master’s in Power Electronics & Drives System from MNIT Jaipur, I combine my expertise in engineering with a deep passion for artificial intelligence and neural networks.</p>
+                        <p>Currently focused on building advanced deep learning models and exploring predictive analytics use cases in real-world applications. My work involves Python, TensorFlow, and extracting meaningful insights from complex data structures.</p>
+                    </div>
+                    <div class="journey-timeline">
+                        <h3><i class="fas fa-rocket"></i> My Journey</h3>
+                        <ul class="timeline">
+                            <li>
+                                <strong>Data Science Transition</strong> 
+                                <span>Building advanced deep learning models and exploring predictive analytics based solutions.</span>
+                            </li>
+                            <li>
+                                <strong>Commercial Vehicle Industry</strong>
+                                <span>Developed AI-powered solutions for vehicle performance and hybrid EVs system analysis. optimization</span>
+                            </li>
+                            <li>
+                                <strong>MNIT Jaipur, Rajasthan</strong>
+                                <span>Master’s degree in Power Electronics & Drives.</span>
+                            </li>
+                            <li>
+                                <strong>MBM Jodhpur, Rajasthan</strong>
+                                <span>Bachelor’s in Electrical & Electronics Engineering.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container glass-panel">
+                <h2 class="section-title"><span>02.</span> Skills & Expertise</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3><i class="fas fa-laptop-code"></i> Core Technologies</h3>
+                        <ul>
+                            <li><i class="fab fa-python skill-icon"></i> Python</li>
+                            <li><i class="fas fa-square-root-alt skill-icon"></i> MATLAB</li>
+                            <li><i class="fab fa-js-square skill-icon"></i> JavaScript (ES6+)</li>
+                            <li><i class="fab fa-html5 skill-icon"></i> HTML / CSS</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-brain"></i> AI & Machine Learning</h3>
+                        <ul>
+                            <li><i class="fas fa-project-diagram skill-icon"></i> TensorFlow</li>
+                            <li><i class="fas fa-cogs skill-icon"></i> Keras</li>
+                            <li><i class="fas fa-chart-line skill-icon"></i> Scikit-learn</li>
+                            <li><i class="fas fa-eye skill-icon"></i> Computer Vision</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-database"></i> Data & Tools</h3>
+                        <ul>
+                            <li><i class="fas fa-table skill-icon"></i> Pandas & NumPy</li>
+                            <li><i class="fas fa-chart-pie skill-icon"></i> Matplotlib & Seaborn</li>
+                            <li><i class="fab fa-git-alt skill-icon"></i> Git & GitHub</li>
+                            <li><i class="fas fa-envelope-open-text skill-icon"></i> Data Visualization</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-industry"></i> Industry Domains</h3>
+                        <ul>
+                            <li><i class="fas fa-truck skill-icon"></i> Commercial Vehicles</li>
+                            <li><i class="fas fa-car-battery skill-icon"></i> Electric Vehicles</li>
+                            <li><i class="fas fa-bolt skill-icon"></i> Power Electronics</li>
+                            <li><i class="fas fa-boxes skill-icon"></i> Container Optimization</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <h2 class="section-title"><span>03.</span> Featured Projects</h2>
+                <div class="project-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-panel">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <i class="fas fa-folder-open folder-icon"></i>
+                                <div class="project-links">
+                                    <a href="https://github.com/SANDEEP1999py/EV_SIM_EDIT" target="_blank"><i class="fab fa-github"></i></a>
+                                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                            <h3 class="project-title"><a href="https://github.com/SANDEEP1999py/EV_SIM_EDIT" target="_blank">EV_SIM_EDIT</a></h3>
+                            <div class="project-description">
+                                <p>An electric vehicle simulation and analysis repository written in Python. This project delves into performance analysis and improvements in battery systems in hybrid EVs.</p>
+                            </div>
+                            <ul class="project-tech-list">
+                                <li>Python</li>
+                                <li>Simulation</li>
+                                <li>Automotive Data</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-panel">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <i class="fas fa-folder-open folder-icon"></i>
+                                <div class="project-links">
+                                    <a href="https://github.com/SANDEEP1999py/viralmin-ai" target="_blank"><i class="fab fa-github"></i></a>
+                                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                            <h3 class="project-title"><a href="https://github.com/SANDEEP1999py/viralmin-ai" target="_blank">ViralMind AI</a></h3>
+                            <div class="project-description">
+                                <p>An AI pipeline application designed to process complex automation tasks utilizing modern TypeScript-based infrastructure.</p>
+                            </div>
+                            <ul class="project-tech-list">
+                                <li>TypeScript</li>
+                                <li>Next.js</li>
+                                <li>AI SDKs</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-panel">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <i class="fas fa-folder-open folder-icon"></i>
+                                <div class="project-links">
+                                    <a href="https://github.com/SANDEEP1999py/python-snake_gun_water" target="_blank"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                            <h3 class="project-title"><a href="https://github.com/SANDEEP1999py/python-snake_gun_water" target="_blank">Snake Water Gun AI</a></h3>
+                            <div class="project-description">
+                                <p>A Python-based strategic implementation of the classic game "Snake, Water, Gun", exploring random states and algorithmic decision making.</p>
+                            </div>
+                            <ul class="project-tech-list">
+                                <li>Python</li>
+                                <li>Game Logic</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container glass-panel contact-container">
+                <div class="contact-info">
+                    <h2 class="section-title"><span>04.</span> Get In Touch</h2>
+                    <p class="contact-desc">
+                        I am open to collaborations, freelance projects, and learning opportunities in AI, Machine Learning, and Data Science. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+                    </p>
+                    <div class="contact-methods">
+                        <div class="method">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:sandybikundia1312@gmail.com">sandybikundia1312@gmail.com</a>
+                        </div>
+                        <div class="method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>India</span>
+                        </div>
+                    </div>
+                    <!-- EmailJS functionality requirement script placeholder (actual import in JS) -->
+                    <p><small><em>The form is connected to EmailJS to deliver your message securely.</em></small></p>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form id="contact-form" class="glass-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="user_name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="user_email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Hello Sandeep, let's collaborate..."></textarea>
+                        </div>
+                        <button type="submit" class="btn primary-btn submit-btn">
+                            <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+                        </button>
+                        <div id="form-status" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container filter-glass">
+            <div class="social-links-footer">
+                <a href="https://github.com/SANDEEP1999py" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/sandeep-bikundia-1a075a1b0/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.kaggle.com/SandyBikundia13" target="_blank" aria-label="Kaggle"><i class="fab fa-kaggle"></i></a>
+            </div>
+            <p>&copy; 2026 Sandeep Bikundia. Inspired by Neural Networks and Modern Web Design.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- EmailJS SDK Integration -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+    <script src="neural-bg.js"></script>
+</body>
+</html>
